@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KPL_MOD9_SE-48_04_103022400036_PAA")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c915b41485e1ed917a4958e4c152c126dc968cd5")]
 [assembly: System.Reflection.AssemblyProductAttribute("KPL_MOD9_SE-48_04_103022400036_PAA")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KPL_MOD9_SE-48_04_103022400036_PAA")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

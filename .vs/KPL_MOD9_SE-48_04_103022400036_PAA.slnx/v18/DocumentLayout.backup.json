@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "D:\\modul9\\KPL_MOD9_SE-48_04_103022400036_PAA\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0A1BA345-ED8B-4ACC-87A0-C8C46F170C57}|KPL_MOD9_SE-48_04_103022400036_PAA.csproj|d:\\modul9\\kpl_mod9_se-48_04_103022400036_paa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0A1BA345-ED8B-4ACC-87A0-C8C46F170C57}|KPL_MOD9_SE-48_04_103022400036_PAA.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BF0E3C23-2FBE-6034-190E-69CBC707EF66}|KPL_MOD9_SE-48_04_103022400036_PAA.csproj|d:\\modul9\\kpl_mod9_se-48_04_103022400036_paa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF0E3C23-2FBE-6034-190E-69CBC707EF66}|KPL_MOD9_SE-48_04_103022400036_PAA.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF0E3C23-2FBE-6034-190E-69CBC707EF66}|KPL_MOD9_SE-48_04_103022400036_PAA.csproj|d:\\modul9\\kpl_mod9_se-48_04_103022400036_paa\\bank_transfer_config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BF0E3C23-2FBE-6034-190E-69CBC707EF66}|KPL_MOD9_SE-48_04_103022400036_PAA.csproj|solutionrelative:bank_transfer_config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,17 +18,30 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "bank_transfer_config.json",
+              "DocumentMoniker": "D:\\modul9\\KPL_MOD9_SE-48_04_103022400036_PAA\\bank_transfer_config.json",
+              "RelativeDocumentMoniker": "bank_transfer_config.json",
+              "ToolTip": "D:\\modul9\\KPL_MOD9_SE-48_04_103022400036_PAA\\bank_transfer_config.json",
+              "RelativeToolTip": "bank_transfer_config.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-29T00:20:21.178Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\modul9\\KPL_MOD9_SE-48_04_103022400036_PAA\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "D:\\modul9\\KPL_MOD9_SE-48_04_103022400036_PAA\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ToolTip": "D:\\modul9\\KPL_MOD9_SE-48_04_103022400036_PAA\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwBsAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-29T00:03:42.778Z",
               "EditorCaption": ""
